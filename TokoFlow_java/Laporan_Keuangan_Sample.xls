@@ -1,0 +1,291 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!--[if gte mso 9]>
+<xml>
+ <x:ExcelWorkbook>
+  <x:ExcelWorksheets>
+   <x:ExcelWorksheet>
+    <x:Name>Laporan Keuangan</x:Name>
+    <x:WorksheetOptions>
+     <x:DisplayGridlines/>
+    </x:WorksheetOptions>
+   </x:ExcelWorksheet>
+  </x:ExcelWorksheets>
+ </x:ExcelWorkbook>
+</xml>
+<![endif]-->
+<style>
+body { font-family: 'Segoe UI', Calibri, Arial, sans-serif; font-size: 11pt; color: #0F172A; }
+table { border-collapse: collapse; margin-bottom: 24px; }
+.store-name { font-size: 18pt; font-weight: bold; color: #1E3A8A; }
+.store-sub { font-size: 10pt; color: #64748B; }
+.doc-title { font-size: 15pt; font-weight: bold; color: #0F172A; }
+.section-header { font-size: 12pt; font-weight: bold; background-color: #1E3A8A; color: #FFFFFF; padding: 8px 12px; }
+.section-sub { font-size: 11pt; font-weight: bold; background-color: #334155; color: #FFFFFF; padding: 6px 10px; }
+.kpi-card { border: 1px solid #CBD5E1; padding: 10px; background-color: #FFFFFF; vertical-align: top; }
+.kpi-title { font-size: 9pt; font-weight: bold; color: #64748B; text-transform: uppercase; }
+.kpi-val { font-size: 14pt; font-weight: bold; color: #0F172A; mso-number-format:"\#\,\#\#0"; }
+.kpi-sub { font-size: 8.5pt; color: #10B981; font-weight: bold; }
+.th-col { background-color: #1E293B; color: #FFFFFF; font-weight: bold; text-align: center; border: 1px solid #64748B; padding: 6px 8px; font-size: 10pt; }
+.td-text { text-align: left; border: 1px solid #E2E8F0; padding: 5px 8px; }
+.td-center { text-align: center; border: 1px solid #E2E8F0; padding: 5px 8px; }
+.td-invoice { text-align: left; border: 1px solid #E2E8F0; padding: 5px 8px; mso-number-format:"\@"; font-weight: bold; color: #1E3A8A; }
+.td-num { text-align: right; border: 1px solid #E2E8F0; padding: 5px 8px; mso-number-format:"\#\,\#\#0"; }
+.td-profit { text-align: right; border: 1px solid #E2E8F0; padding: 5px 8px; color: #16A34A; font-weight: bold; mso-number-format:"\#\,\#\#0"; }
+.td-pct { text-align: right; border: 1px solid #E2E8F0; padding: 5px 8px; mso-number-format:"0\.0%"; }
+.zebra { background-color: #F8FAFC; }
+.total-row { background-color: #EFF6FF; font-weight: bold; border-top: 2px solid #2563EB; border-bottom: 2px solid #2563EB; padding: 6px 8px; }
+</style>
+</head>
+<body>
+<table width="100%">
+ <tr>
+  <td colspan="5" class="store-name">TEGAR COPYFLOW</td>
+  <td colspan="3" align="right" class="doc-title">LAPORAN KEUANGAN & LABA RUGI</td>
+ </tr>
+ <tr>
+  <td colspan="5" class="store-sub">Pusat Fotokopi, Print &amp; Penjualan ATK</td>
+  <td colspan="3" align="right" class="store-sub"><b>Periode:</b> MONTHLY (2026-10-01 s/d 2026-10-27)</td>
+ </tr>
+ <tr>
+  <td colspan="5" class="store-sub">Jl. Percetakan Raya No. 45, Jakarta | WA: 0812-3456-7890</td>
+  <td colspan="3" align="right" class="store-sub"><b>Waktu Ekspor:</b> 27/10/2026 10:55:04 WIB</td>
+ </tr>
+</table>
+<br>
+<table width="100%">
+ <tr><td colspan="8" class="section-header">RINGKASAN EKSEKUTIF KEUANGAN (8 METRIK UTAMA)</td></tr>
+ <tr>
+  <td colspan="2" class="kpi-card"><div class="kpi-title">TOTAL OMZET</div><div class="kpi-val">Rp 1.154.000</div><div class="kpi-sub">6 Transaksi Selesai</div></td>
+  <td colspan="2" class="kpi-card"><div class="kpi-title">HPP MODAL (FIFO)</div><div class="kpi-val">Rp 644.400</div><div class="kpi-sub" style="color:#64748B;">Modal Pokok Terjual</div></td>
+  <td colspan="2" class="kpi-card"><div class="kpi-title">LABA KOTOR</div><div class="kpi-val" style="color:#16A34A;">Rp 509.600</div><div class="kpi-sub">Margin: 44.2%</div></td>
+  <td colspan="2" class="kpi-card"><div class="kpi-title">PENGELUARAN OPERASIONAL</div><div class="kpi-val" style="color:#DC2626;">Rp 620.000</div><div class="kpi-sub" style="color:#DC2626;">9 Catatan Beban</div></td>
+ </tr>
+ <tr>
+  <td colspan="2" class="kpi-card" style="background-color:#F0FDF4; border:2px solid #86EFAC;"><div class="kpi-title">LABA BERSIH AKHIR</div><div class="kpi-val" style="color:#15803D;">Rp -110.400</div><div class="kpi-sub" style="color:#15803D;">Margin Bersih: -9.6%</div></td>
+  <td colspan="2" class="kpi-card"><div class="kpi-title">MARGIN KOTOR</div><div class="kpi-val" style="color:#16A34A;">44.2%</div><div class="kpi-sub">(Laba Kotor / Omzet)</div></td>
+  <td colspan="2" class="kpi-card"><div class="kpi-title">MARGIN BERSIH</div><div class="kpi-val" style="color:#0284C7;">-9.6%</div><div class="kpi-sub">(Laba Bersih / Omzet)</div></td>
+  <td colspan="2" class="kpi-card"><div class="kpi-title">TOTAL TRANSAKSI</div><div class="kpi-val" style="color:#1E293B;">6</div><div class="kpi-sub" style="color:#64748B;">Invoice Valid</div></td>
+ </tr>
+</table>
+<br>
+<table width="100%">
+ <tr><td colspan="7" class="section-sub">1. PERFORMA PENJUALAN PRODUK & JASA (URUT TERLARIS)</td></tr>
+ <tr>
+  <th class="th-col" width="5%">No</th>
+  <th class="th-col" width="35%">Nama Barang / Jasa</th>
+  <th class="th-col" width="10%">Tipe</th>
+  <th class="th-col" width="10%">Qty Terjual</th>
+  <th class="th-col" width="14%">Total Omzet (Rp)</th>
+  <th class="th-col" width="13%">Total HPP FIFO (Rp)</th>
+  <th class="th-col" width="13%">Laba Kotor (Rp)</th>
+ </tr>
+ <tr>
+  <td class="td-center">1</td>
+  <td class="td-text"><b>Jasa Fotokopi A4 Hitam Putih (1 Sisi)</b></td>
+  <td class="td-center">JASA</td>
+  <td class="td-num">20</td>
+  <td class="td-num">6.000</td>
+  <td class="td-num">2.400</td>
+  <td class="td-profit">3.600</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">2</td>
+  <td class="td-text"><b>Test Binder Clip No 105</b></td>
+  <td class="td-center">BARANG</td>
+  <td class="td-num">15</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+ </tr>
+ <tr>
+  <td class="td-center">3</td>
+  <td class="td-text"><b>Test Binder Clip 1793070715096</b></td>
+  <td class="td-center">BARANG</td>
+  <td class="td-num">15</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">4</td>
+  <td class="td-text"><b>Test Binder Clip 1793070734363</b></td>
+  <td class="td-center">BARANG</td>
+  <td class="td-num">15</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+ </tr>
+ <tr>
+  <td class="td-center">5</td>
+  <td class="td-text"><b>Test Binder Clip 1793073098692</b></td>
+  <td class="td-center">BARANG</td>
+  <td class="td-num">15</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">6</td>
+  <td class="td-text"><b>Test Binder Clip 1793073233485</b></td>
+  <td class="td-center">BARANG</td>
+  <td class="td-num">15</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+ </tr>
+ <tr>
+  <td class="td-center">7</td>
+  <td class="td-text"><b>Jasa Print Warna A4 (Teks &amp; Gambar)</b></td>
+  <td class="td-center">JASA</td>
+  <td class="td-num">3</td>
+  <td class="td-num">6.000</td>
+  <td class="td-num">2.100</td>
+  <td class="td-profit">3.900</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">8</td>
+  <td class="td-text"><b>Buku Tulis Sinar Dunia 38 Lembar</b></td>
+  <td class="td-center">BARANG</td>
+  <td class="td-num">2</td>
+  <td class="td-num">9.000</td>
+  <td class="td-num">6.400</td>
+  <td class="td-profit">2.600</td>
+ </tr>
+ <tr>
+  <td class="td-center">9</td>
+  <td class="td-text"><b>Pulpen Standard AE7 0.5 Hitam</b></td>
+  <td class="td-center">BARANG</td>
+  <td class="td-num">1</td>
+  <td class="td-num">3.000</td>
+  <td class="td-num">2.000</td>
+  <td class="td-profit">1.000</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">10</td>
+  <td class="td-text"><b>Jasa Jilid Lakban Biasa + Mika</b></td>
+  <td class="td-center">JASA</td>
+  <td class="td-num">1</td>
+  <td class="td-num">5.000</td>
+  <td class="td-num">1.800</td>
+  <td class="td-profit">3.200</td>
+ </tr>
+ <tr class="total-row">
+  <td colspan="3" align="center"><b>TOTAL KESELURUHAN</b></td>
+  <td class="td-num"><b>102</b></td>
+  <td class="td-num"><b>1.154.000</b></td>
+  <td class="td-num"><b>639.700</b></td>
+  <td class="td-profit"><b>514.300</b></td>
+ </tr>
+</table>
+<br>
+<table width="100%">
+ <tr><td colspan="4" class="section-sub">2. RINCIAN PENGELUARAN OPERASIONAL TOKO</td></tr>
+ <tr>
+  <th class="th-col" width="8%">No</th>
+  <th class="th-col" width="52%">Kategori Pengeluaran</th>
+  <th class="th-col" width="25%">Total Nominal Biaya (Rp)</th>
+  <th class="th-col" width="15%">Porsi Beban (%)</th>
+ </tr>
+ <tr>
+  <td class="td-center">1</td>
+  <td class="td-text">Listrik</td>
+  <td class="td-num">500.000</td>
+  <td class="td-pct">80.6%</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">2</td>
+  <td class="td-text">Operasional</td>
+  <td class="td-num">120.000</td>
+  <td class="td-pct">19.4%</td>
+ </tr>
+ <tr class="total-row">
+  <td colspan="2" align="center"><b>TOTAL BIAYA OPERASIONAL</b></td>
+  <td class="td-num" style="color:#DC2626;"><b>620.000</b></td>
+  <td class="td-pct"><b>100.0%</b></td>
+ </tr>
+</table>
+<br>
+<table width="100%">
+ <tr><td colspan="8" class="section-sub">3. RIWAYAT TRANSAKSI PENJUALAN (6 TRANSAKSI)</td></tr>
+ <tr>
+  <th class="th-col" width="5%">No</th>
+  <th class="th-col" width="18%">No. Invoice</th>
+  <th class="th-col" width="18%">Tanggal & Waktu</th>
+  <th class="th-col" width="11%">Metode</th>
+  <th class="th-col" width="13%">Total (Rp)</th>
+  <th class="th-col" width="13%">HPP FIFO (Rp)</th>
+  <th class="th-col" width="12%">Laba Kotor (Rp)</th>
+  <th class="th-col" width="10%">Status</th>
+ </tr>
+ <tr>
+  <td class="td-center">1</td>
+  <td class="td-invoice">TRX-20261027-0001</td>
+  <td class="td-center">2026-10-27 09:31:42</td>
+  <td class="td-center">Cash</td>
+  <td class="td-num">29.000</td>
+  <td class="td-num">19.400</td>
+  <td class="td-profit">9.600</td>
+  <td class="td-center" style="font-weight:bold; color:#16A34A;">COMPLETED</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">2</td>
+  <td class="td-invoice">TRX-20261027-0002</td>
+  <td class="td-center">2026-10-27 09:33:23</td>
+  <td class="td-center">Cash</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+  <td class="td-center" style="font-weight:bold; color:#16A34A;">COMPLETED</td>
+ </tr>
+ <tr>
+  <td class="td-center">3</td>
+  <td class="td-invoice">TRX-20261027-0005</td>
+  <td class="td-center">2026-10-27 10:11:55</td>
+  <td class="td-center">Cash</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+  <td class="td-center" style="font-weight:bold; color:#16A34A;">COMPLETED</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">4</td>
+  <td class="td-invoice">TRX-20261027-0007</td>
+  <td class="td-center">2026-10-27 10:12:14</td>
+  <td class="td-center">Cash</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+  <td class="td-center" style="font-weight:bold; color:#16A34A;">COMPLETED</td>
+ </tr>
+ <tr>
+  <td class="td-center">5</td>
+  <td class="td-invoice">TRX-20261027-0009</td>
+  <td class="td-center">2026-10-27 10:51:38</td>
+  <td class="td-center">Cash</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+  <td class="td-center" style="font-weight:bold; color:#16A34A;">COMPLETED</td>
+ </tr>
+ <tr class="zebra">
+  <td class="td-center">6</td>
+  <td class="td-invoice">TRX-20261027-0011</td>
+  <td class="td-center">2026-10-27 10:53:53</td>
+  <td class="td-center">Cash</td>
+  <td class="td-num">225.000</td>
+  <td class="td-num">125.000</td>
+  <td class="td-profit">100.000</td>
+  <td class="td-center" style="font-weight:bold; color:#16A34A;">COMPLETED</td>
+ </tr>
+ <tr class="total-row">
+  <td colspan="4" align="center"><b>TOTAL TRANSAKSI</b></td>
+  <td class="td-num"><b>1.154.000</b></td>
+  <td class="td-num"><b>644.400</b></td>
+  <td class="td-profit"><b>509.600</b></td>
+  <td class="td-center">-</td>
+ </tr>
+</table>
+</body>
+</html>
